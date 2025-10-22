@@ -1,0 +1,583 @@
+:root{
+  --bg:#fffdfa; --card:#ffffff; --accent1:#6C63FF; --accent2:#FF7AC6; --accent3:#FFD36C; --muted:#444;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:linear-gradient(180deg,var(--bg),#f0f7ff);color:#111}
+header{background:linear-gradient(90deg,var(--accent3),#fff);padding:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 6px 18px rgba(18,18,60,0.05)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:80px;height:80px;border-radius:20px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;color:white;font-weight:900;font-size:22px}
+nav a{margin:0 10px;color:#333;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;font-size:1rem;transition:0.3s}
+nav a:hover{background:rgba(0,0,0,0.05)}
+.container{max-width:1100px;margin:24px auto;padding:0 18px}
+.card{background:var(--card);border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 8px 24px rgba(99,99,140,0.06)}
+h1,h2,h3{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+img.responsive{width:100%;height:220px;object-fit:cover;border-radius:8px}
+.small{font-size:0.95rem;color:var(--muted);line-height:1.5}
+.button-large{display:inline-block;margin:12px 6px;padding:16px 22px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;font-weight:800;border-radius:16px;text-decoration:none;font-size:1.1rem;text-align:center;transition:0.3s}
+.button-large:hover{opacity:0.85}
+.footer{padding:18px;text-align:center;color:var(--muted);font-size:0.95rem;background:linear-gradient(90deg,var(--accent2),var(--accent1));color:white;border-top-left-radius:12px;border-top-right-radius:12px}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — Inicio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+<section class="card">
+<h1>Welcome to Whispering Words 💻</h1>
+<p>Aprende inglés de forma didáctica y divertida. Navega entre las unidades usando los botones de abajo.</p>
+<div class="grid">
+<a href="unidad1.html" class="button-large">📘 Unit 1</a>
+<a href="unidad2.html" class="button-large">📗 Unit 2</a>
+<a href="unidad3.html" class="button-large">📙 Unit 3</a>
+</div>
+</section>
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — Unit 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+
+<article class="card">
+<h2>To-Be Verb</h2>
+<p class="small">
+El verbo 'to be' es fundamental en inglés para expresar estados y características. Se utiliza para hablar de la identidad, condición, edad, lugar de origen, profesiones y sentimientos. Sus formas principales son: am, is, are, dependiendo del sujeto. Por ejemplo: 'I am happy', 'She is a student', 'They are friends'. Es uno de los primeros verbos que se aprenden porque permite construir oraciones básicas y comunicar información esencial sobre uno mismo y otros.
+</p>
+</article>
+
+<article class="card">
+<h2>Sentences with To-Be Verb</h2>
+<p class="small">
+Para formar oraciones con el verbo 'to be', se coloca el verbo adecuado según el sujeto. Por ejemplo: 'He is tall', 'We are at home'. Se puede usar en afirmativo, negativo y preguntas. Permite describir personas, lugares y cosas. Aprender a construir estas oraciones facilita la comunicación básica en inglés y es el primer paso para hablar correctamente.
+</p>
+</article>
+
+<article class="card">
+<h2>English Alphabet</h2>
+<p class="small">
+El abecedario en inglés consta de 26 letras, desde la A hasta la Z. Se utiliza para escribir palabras, nombres propios y aprender la pronunciación correcta. Aprenderlo ayuda a deletrear y entender la estructura de las palabras. Existen canciones y juegos didácticos que facilitan la memorización del alfabeto.
+</p>
+</article>
+
+<article class="card">
+<h2>Numbers 1-1000</h2>
+<p class="small">
+Los números en inglés se utilizan para contar, decir la edad, precios, fechas y cantidades. Desde el 1 hasta el 1000, es importante conocer la pronunciación y escritura. Por ejemplo: 1-one, 10-ten, 100-one hundred, 1000-one thousand. Dominar los números básicos permite comunicarse en situaciones cotidianas y académicas.
+</p>
+</article>
+
+<article class="card">
+<h2>Nouns</h2>
+<p class="small">
+Los sustantivos nombran personas, lugares, animales o cosas. En inglés, pueden ser contables e incontables, singulares y plurales. Ejemplos: 'book', 'dog', 'apple'. Aprenderlos permite construir oraciones y expresar ideas concretas sobre el mundo que nos rodea.
+</p>
+</article>
+
+<article class="card">
+<h2>Writing Dates in English</h2>
+<p class="small">
+Para escribir fechas en inglés se utiliza el formato: día, mes y año. Por ejemplo: '21 October 2025'. Conocer cómo expresar días, meses y años permite comunicarse correctamente en contextos académicos, sociales y formales.
+</p>
+</article>
+
+<article class="card">
+<h2>Professions</h2>
+<p class="small">
+Las profesiones nombran los trabajos que realizan las personas. Ejemplos: 'teacher', 'doctor', 'engineer'. Aprenderlas permite hablar sobre ocupaciones, describir a personas y entender conversaciones en contextos laborales y educativos.
+</p>
+</article>
+
+<article class="card">
+<h2>Time</h2>
+<p class="small">
+Para decir la hora en inglés se usan expresiones como 'o'clock', 'half past', 'quarter to'. Ejemplo: 'It's three o'clock', 'It's half past five'. Dominar cómo leer y decir la hora es esencial para la vida diaria, citas y horarios.
+</p>
+</article>
+
+<article class="card">
+<h2>Sentences</h2>
+<p class="small">
+Construir oraciones completas permite comunicar ideas, hacer preguntas y describir situaciones. Una oración básica contiene sujeto, verbo y complemento. Ejemplo: 'I like apples', 'She goes to school'. Aprender a formar oraciones correctamente es clave para expresarse en inglés.
+</p>
+</article>
+
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — Unit 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+
+<article class="card">
+<h2>City Times</h2>
+<p class="small">
+Los horarios de ciudades en inglés se expresan usando 'AM' y 'PM'. Por ejemplo: 'New York: 3 PM'. Aprenderlos permite coordinar viajes, reuniones y entender diferencias horarias entre países. También se usan para comprender horarios de transporte y eventos internacionales.
+</p>
+</article>
+
+<article class="card">
+<h2>Family</h2>
+<p class="small">
+La familia se describe con palabras como 'mother', 'father', 'brother', 'sister'. Aprender este vocabulario permite hablar de relaciones personales, describir a los miembros de la familia y entender conversaciones sobre el hogar o actividades familiares.
+</p>
+</article>
+
+<article class="card">
+<h2>Directions</h2>
+<p class="small">
+Para dar direcciones en inglés se usan palabras como 'left', 'right', 'straight', 'corner'. Por ejemplo: 'Go straight and turn left'. Esto facilita la orientación en ciudades, escuelas y lugares nuevos. También ayuda a entender mapas y señales.
+</p>
+</article>
+
+<article class="card">
+<h2>Possessive Pronouns</h2>
+<p class="small">
+Los pronombres posesivos indican pertenencia: 'my', 'your', 'his', 'her', 'our', 'their'. Por ejemplo: 'This is my book', 'That is their house'. Aprenderlos permite expresar propiedad de manera correcta y describir objetos de manera clara.
+</p>
+</article>
+
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — Unit 3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+
+<article class="card">
+<h2>Clothes</h2>
+<p class="small">
+Las prendas de vestir en inglés incluyen 'shirt', 'pants', 'dress', 'shoes'. Aprender el vocabulario de ropa ayuda a describir atuendos, hacer compras y hablar sobre moda de manera básica y divertida.
+</p>
+</article>
+
+<article class="card">
+<h2>Colors</h2>
+<p class="small">
+Los colores se dicen: 'red', 'blue', 'green', 'yellow'. Conocer los colores permite describir objetos, ropa y situaciones cotidianas. Es fundamental en la comunicación básica y para la educación inicial en inglés.
+</p>
+</article>
+
+<article class="card">
+<h2>Singular and Plural</h2>
+<p class="small">
+El singular se usa para un objeto o persona; el plural para varios. Ejemplos: 'cat' – 'cats', 'dog' – 'dogs'. Aprender la regla de pluralización permite formar oraciones correctas y comprender textos sencillos.
+</p>
+</article>
+
+<article class="card">
+<h2>Emotions</h2>
+<p class="small">
+Las emociones se expresan con palabras como 'happy', 'sad', 'angry', 'excited'. Conocer el vocabulario de emociones permite comunicar cómo nos sentimos y entender a los demás.
+</p>
+</article>
+
+<article class="card">
+<h2>Daily Routine</h2>
+<p class="small">
+La rutina diaria se describe con verbos como 'wake up', 'eat breakfast', 'go to school'. Aprender estas expresiones ayuda a hablar de hábitos y actividades cotidianas.
+</p>
+</article>
+
+<article class="card">
+<h2>Directions in English</h2>
+<p class="small">
+Dar direcciones se realiza con frases como 'Turn right', 'Go straight', 'It's next to the bank'. Dominar estas expresiones facilita la orientación y comunicación en lugares desconocidos.
+</p>
+</article>
+
+<article class="card">
+<h2>Possessive Adjectives</h2>
+<p class="small">
+Los adjetivos posesivos indican propiedad: 'my', 'your', 'his', 'her', 'our', 'their'. Por ejemplo: 'This is my bag', 'That is her notebook'. Aprenderlos permite expresar posesión correctamente en oraciones.
+</p>
+</article>
+
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — Unit 1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+
+<article class="card">
+<h2>To-Be Verb</h2>
+<img class="responsive" src="https://i.imgur.com/8c2r2QH.png" alt="To-Be Verb">
+<p class="small">
+El verbo 'to be' es fundamental en inglés para expresar estados y características. Se utiliza para hablar de la identidad, condición, edad, lugar de origen, profesiones y sentimientos. Sus formas principales son: am, is, are, dependiendo del sujeto. Por ejemplo: 'I am happy', 'She is a student', 'They are friends'. Es uno de los primeros verbos que se aprenden porque permite construir oraciones básicas y comunicar información esencial sobre uno mismo y otros.
+</p>
+<a href="https://www.youtube.com/watch?v=YykjpeuMNEk" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>Sentences with To-Be Verb</h2>
+<img class="responsive" src="https://i.imgur.com/qXlGBcN.png" alt="Sentences To-Be">
+<p class="small">
+Para formar oraciones con el verbo 'to be', se coloca el verbo adecuado según el sujeto. Por ejemplo: 'He is tall', 'We are at home'. Se puede usar en afirmativo, negativo y preguntas. Permite describir personas, lugares y cosas. Aprender a construir estas oraciones facilita la comunicación básica en inglés y es el primer paso para hablar correctamente.
+</p>
+<a href="https://www.youtube.com/watch?v=7sR0PR6Snhg" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>English Alphabet</h2>
+<img class="responsive" src="https://i.imgur.com/H0M7vYH.png" alt="Alphabet">
+<p class="small">
+El abecedario en inglés consta de 26 letras, desde la A hasta la Z. Se utiliza para escribir palabras, nombres propios y aprender la pronunciación correcta. Aprenderlo ayuda a deletrear y entender la estructura de las palabras. Existen canciones y juegos didácticos que facilitan la memorización del alfabeto.
+</p>
+<a href="https://www.youtube.com/watch?v=75p-N9YKqNo" target="_blank" class="audio-link">🎬 Canción del Alfabeto</a>
+</article>
+
+<article class="card">
+<h2>Numbers 1-1000</h2>
+<img class="responsive" src="https://i.imgur.com/dx4iWEl.png" alt="Numbers 1-1000">
+<p class="small">
+Los números en inglés se utilizan para contar, decir la edad, precios, fechas y cantidades. Desde el 1 hasta el 1000, es importante conocer la pronunciación y escritura. Por ejemplo: 1-one, 10-ten, 100-one hundred, 1000-one thousand. Dominar los números básicos permite comunicarse en situaciones cotidianas y académicas.
+</p>
+<a href="https://www.youtube.com/watch?v=DR-cfDsHCGA" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>Nouns</h2>
+<img class="responsive" src="https://i.imgur.com/4Q4s0CJ.png" alt="Nouns">
+<p class="small">
+Los sustantivos nombran personas, lugares, animales o cosas. En inglés, pueden ser contables e incontables, singulares y plurales. Ejemplos: 'book', 'dog', 'apple'. Aprenderlos permite construir oraciones y expresar ideas concretas sobre el mundo que nos rodea.
+</p>
+<a href="https://www.youtube.com/watch?v=c1yStM62v3I" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>Writing Dates in English</h2>
+<img class="responsive" src="https://i.imgur.com/tk9WfF1.png" alt="Dates">
+<p class="small">
+Para escribir fechas en inglés se utiliza el formato: día, mes y año. Por ejemplo: '21 October 2025'. Conocer cómo expresar días, meses y años permite comunicarse correctamente en contextos académicos, sociales y formales.
+</p>
+<a href="https://www.youtube.com/watch?v=zV5_b8dkJLI" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>Professions</h2>
+<img class="responsive" src="https://i.imgur.com/tZ6Lq5Q.png" alt="Professions">
+<p class="small">
+Las profesiones nombran los trabajos que realizan las personas. Ejemplos: 'teacher', 'doctor', 'engineer'. Aprenderlas permite hablar sobre ocupaciones, describir a personas y entender conversaciones en contextos laborales y educativos.
+</p>
+<a href="https://www.youtube.com/watch?v=4x8UQq9iU5A" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>Time</h2>
+<img class="responsive" src="https://i.imgur.com/oPBK9Wj.png" alt="Time">
+<p class="small">
+Para decir la hora en inglés se usan expresiones como 'o'clock', 'half past', 'quarter to'. Ejemplo: 'It's three o'clock', 'It's half past five'. Dominar cómo leer y decir la hora es esencial para la vida diaria, citas y horarios.
+</p>
+<a href="https://www.youtube.com/watch?v=1gAG04i0KIA" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+<article class="card">
+<h2>Sentences</h2>
+<img class="responsive" src="https://i.imgur.com/hV9RHW0.png" alt="Sentences">
+<p class="small">
+Construir oraciones completas permite comunicar ideas, hacer preguntas y describir situaciones. Una oración básica contiene sujeto, verbo y complemento. Ejemplo: 'I like apples', 'She goes to school'. Aprender a formar oraciones correctamente es clave para expresarse en inglés.
+</p>
+<a href="https://www.youtube.com/watch?v=WJcbU5k7ycA" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+import os
+import zipfile
+
+# Carpeta temporal para los archivos
+folder_name = "whispering_words"
+os.makedirs(folder_name, exist_ok=True)
+
+# CSS
+css_content = """
+:root{
+  --bg:#fffdfa; --card:#ffffff; --accent1:#6C63FF; --accent2:#FF7AC6; --accent3:#FFD36C; --muted:#444;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:linear-gradient(180deg,var(--bg),#f0f7ff);color:#111}
+header{background:linear-gradient(90deg,var(--accent3),#fff);padding:20px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 6px 18px rgba(18,18,60,0.05)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:80px;height:80px;border-radius:20px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;color:white;font-weight:900;font-size:22px}
+nav a{margin:0 10px;color:#333;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;font-size:1rem;transition:0.3s}
+nav a:hover{background:rgba(0,0,0,0.05)}
+.container{max-width:1100px;margin:24px auto;padding:0 18px}
+.card{background:var(--card);border-radius:12px;padding:20px;margin-bottom:20px;box-shadow:0 8px 24px rgba(99,99,140,0.06)}
+h1,h2,h3{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+img.responsive{width:100%;height:220px;object-fit:cover;border-radius:8px}
+.small{font-size:0.95rem;color:var(--muted);line-height:1.5}
+.button-large{display:inline-block;margin:12px 6px;padding:16px 22px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;font-weight:800;border-radius:16px;text-decoration:none;font-size:1.1rem;text-align:center;transition:0.3s}
+.button-large:hover{opacity:0.85}
+.footer{padding:18px;text-align:center;color:var(--muted);font-size:0.95rem;background:linear-gradient(90deg,var(--accent2),var(--accent1));color:white;border-top-left-radius:12px;border-top-right-radius:12px}
+"""
+
+# Guardar CSS
+with open(os.path.join(folder_name, "style.css"), "w", encoding="utf-8") as f:
+    f.write(css_content)
+
+# HTML básico para index.html
+index_html = """
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — Inicio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+<section class="card">
+<h1>Welcome to Whispering Words 💻</h1>
+<p>Aprende inglés de forma didáctica y divertida. Navega entre las unidades usando los botones de abajo.</p>
+<div class="grid">
+<a href="unidad1.html" class="button-large">📘 Unit 1</a>
+<a href="unidad2.html" class="button-large">📗 Unit 2</a>
+<a href="unidad3.html" class="button-large">📙 Unit 3</a>
+</div>
+</section>
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+"""
+
+# Guardar index.html
+with open(os.path.join(folder_name, "index.html"), "w", encoding="utf-8") as f:
+    f.write(index_html)
+
+# Function to create units HTML
+def create_unit(filename, unit_title, topics):
+    content = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whispering Words — {unit_title}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="brand">
+  <div class="logo">WW</div>
+  <div style="font-weight:900; font-size:1.2rem; line-height:1.2">
+    Whispering Words<br><span style="font-size:0.85rem;">Didactic English Class</span>
+  </div>
+</div>
+<nav>
+<a href="index.html">🏠 Inicio</a>
+<a href="unidad1.html">📘 Unit 1</a>
+<a href="unidad2.html">📗 Unit 2</a>
+<a href="unidad3.html">📙 Unit 3</a>
+</nav>
+</header>
+<main class="container">
+"""
+    for topic in topics:
+        content += f"""
+<article class="card">
+<h2>{topic['title']}</h2>
+<img class="responsive" src="{topic['img']}" alt="{topic['title']}">
+<p class="small">{topic['desc']}</p>
+<a href="{topic['video']}" target="_blank" class="audio-link">🎬 Video Explicativo</a>
+</article>
+"""
+    content += """
+</main>
+<footer class="footer">
+🎓 <strong>Created by:</strong> Rosmery Velásquez, Margarita Castellanos, Karen Orozco & Ashley Mesías.<br>
+🌸 <em>Whispering Words — Learning with colors and fun.</em>
+</footer>
+</body>
+</html>
+"""
+    with open(os.path.join(folder_name, filename), "w", encoding="utf-8") as f:
+        f.write(content)
+
+# Unit 1 topics
+unit1_topics = [
+    {"title":"To-Be Verb", "img":"https://i.imgur.com/8c2r2QH.png", "desc":"El verbo 'to be' es fundamental...", "video":"https://www.youtube.com/watch?v=YykjpeuMNEk"},
+    {"title":"Sentences with To-Be Verb", "img":"https://i.imgur.com/qXlGBcN.png", "desc":"Para formar oraciones con el verbo...", "video":"https://www.youtube.com/watch?v=7sR0PR6Snhg"},
+    {"title":"English Alphabet", "img":"https://i.imgur.com/H0M7vYH.png", "desc":"El abecedario en inglés consta de 26 letras...", "video":"https://www.youtube.com/watch?v=75p-N9YKqNo"},
+    {"title":"Numbers 1-1000", "img":"https://i.imgur.com/dx4iWEl.png", "desc":"Los números en inglés se utilizan para contar...", "video":"https://www.youtube.com/watch?v=DR-cfDsHCGA"},
+    {"title":"Nouns", "img":"https://i.imgur.com/4Q4s0CJ.png", "desc":"Los sustantivos nombran personas, lugares, animales o cosas...", "video":"https://www.youtube.com/watch?v=c1yStM62v3I"},
+    {"title":"Writing Dates in English", "img":"https://i.imgur.com/tk9WfF1.png", "desc":"Para escribir fechas en inglés se utiliza el formato...", "video":"https://www.youtube.com/watch?v=zV5_b8dkJLI"},
+    {"title":"Professions", "img":"https://i.imgur.com/tZ6Lq5Q.png", "desc":"Las profesiones nombran los trabajos que realizan las personas...", "video":"https://www.youtube.com/watch?v=4x8UQq9iU5A"},
+    {"title":"Time", "img":"https://i.imgur.com/oPBK9Wj.png", "desc":"Para decir la hora en inglés se usan expresiones...", "video":"https://www.youtube.com/watch?v=1gAG04i0KIA"},
+    {"title":"Sentences", "img":"https://i.imgur.com/hV9RHW0.png", "desc":"Construir oraciones completas permite comunicar ideas...", "video":"https://www.youtube.com/watch?v=WJcbU5k7ycA"}
+]
+
+# Unit 2 topics
+unit2_topics = [
+    {"title":"City Times", "img":"https://i.imgur.com/MfPZ9xH.png", "desc":"Los horarios de ciudades en inglés se expresan usando AM y PM...", "video":"https://www.youtube.com/watch?v=fk-5_U_5n7Y"},
+    {"title":"Family", "img":"https://i.imgur.com/qHhbWzi.png", "desc":"La familia se describe con palabras como 'mother', 'father'...", "video":"https://www.youtube.com/watch?v=Ypk2MZ9eQDQ"},
+    {"title":"Directions", "img":"https://i.imgur.com/0I6N5Qx.png", "desc":"Para dar direcciones en inglés se usan palabras como 'left', 'right'...", "video":"https://www.youtube.com/watch?v=8JzX0xqTQj4"},
+    {"title":"Possessive Pronouns", "img":"https://i.imgur.com/K76aGnv.png", "desc":"Los pronombres posesivos indican pertenencia...", "video":"https://www.youtube.com/watch?v=u3bgTcS2d1Q"}
+]
+
+# Unit 3 topics
+unit3_topics = [
+    {"title":"Clothes", "img":"https://i.imgur.com/6Xf4WcF.png", "desc":"Las prendas de vestir en inglés incluyen 'shirt', 'pants', 'dress', 'shoes'...", "video":"https://www.youtube.com/watch?v=0R2HID4qT60"},
+    {"title":"Colors", "img":"https://i.imgur.com/JnXl0wC.png", "desc":"Los colores se dicen: 'red', 'blue', 'green', 'yellow'...", "video":"https://www.youtube.com/watch?v=6p9Il_j0zjc"},
+    {"title":"Singular and Plural", "img":"https://i.imgur.com/1LxHkqB.png", "desc":"El singular se usa para un objeto o persona; el plural para varios...", "video":"https://www.youtube.com/watch?v=z7mjIRvHn9M"},
+    {"title":"Emotions", "img":"https://i.imgur.com/owD1Dtu.png", "desc":"Las emociones se expresan con palabras como 'happy', 'sad', 'angry'...", "video":"https://www.youtube.com/watch?v=6pY7K82b3A0"},
+    {"title":"Daily Routine", "img":"https://i.imgur.com/WbT7mE5.png", "desc":"La rutina diaria se describe con verbos como 'wake up', 'eat breakfast'...", "video":"https://www.youtube.com/watch?v=0k4EBwpm0Xk"},
+    {"title":"Directions in English", "img":"https://i.imgur.com/3vN6hGL.png", "desc":"Dar direcciones se realiza con frases como 'Turn right', 'Go straight'...", "video":"https://www.youtube.com/watch?v=IY9V2l1VhJY"},
+    {"title":"Possessive Adjectives", "img":"https://i.imgur.com/0pBj0Wk.png", "desc":"Los adjetivos posesivos indican propiedad: 'my', 'your', 'his', 'her', 'our', 'their'...", "video":"https://www.youtube.com/watch?v=aKpEbo07NHk"}
+]
+
+# Crear unidades
+create_unit("unidad1.html", "Unit 1", unit1_topics)
+create_unit("unidad2.html", "Unit 2", unit2_topics)
+create_unit("unidad3.html", "Unit 3", unit3_topics)
+
+# Crear ZIP
+zipf = zipfile.ZipFile("whispering_words.zip", "w", zipfile.ZIP_DEFLATED)
+for root, dirs, files in os.walk(folder_name):
+    for file in files:
+        zipf.write(os.path.join(root, file), arcname=file)
+zipf.close()
+
+print("✅ ZIP creado: whispering_words.zip")
